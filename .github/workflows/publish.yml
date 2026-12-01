@@ -1,0 +1,42 @@
+name: publish
+
+# Packages one free library (tools/package.py) and publishes it as a release:
+# the zip, its licence text and its credit. Run by hand, one library per run:
+#   Actions > publish > Run workflow, id = salamander | growlybass | big-rusty-drums | vcsl | vsco2ce
+# Only CC0, public-domain and CC-BY libraries are packaged (package.py refuses others).
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: 'Library id (tools/manifest.json)'
+        required: true
+      tag_date:
+        description: 'Date for the release tag (YYYY-MM-DD)'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Package
+        run: python tools/package.py "${{ inputs.id }}" --work work --out out
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="${{ inputs.id }}-${{ inputs.tag_date }}"
+          credit=$(head -n 3 "out/${{ inputs.id }}-CREDIT.txt")
+          sha=$(python -c "import json;print(json.load(open('out/${{ inputs.id }}.json'))['sha256'])")
+          size=$(python -c "import json;print(json.load(open('out/${{ inputs.id }}.json'))['size'])")
+          printf '%s\n\nSHA-256: %s\nSize: %s bytes\n\nThe licence text is attached as %s-LICENSE.txt and is also inside the zip.\n' \
+            "$credit" "$sha" "$size" "${{ inputs.id }}" > notes.md
+          gh release create "$tag" --title "$tag" --notes-file notes.md \
+            "out/${{ inputs.id }}.zip" "out/${{ inputs.id }}-LICENSE.txt" "out/${{ inputs.id }}-CREDIT.txt" "out/${{ inputs.id }}.json"

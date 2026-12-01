@@ -1,0 +1,407 @@
+{
+ "note": "Free multisample libraries for the sounds that need real recordings. Licences were read from each project's own page or repository on 2026-11-25. Re-read the licence file inside each download before shipping anything.",
+ "tiers": {
+  "safe": "CC0 or public domain: may be bundled in a commercial product, no conditions.",
+  "attribution": "CC-BY: may be bundled commercially if the author is credited (see ATTRIBUTION.md written by the fetch script).",
+  "personal": "Non-commercial or share-alike terms: fine for your own playing, do NOT ship inside Tourflow."
+ },
+ "libraries": [
+  {
+   "id": "vcsl",
+   "name": "Versilian Community Sample Library",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "Steinway B grand",
+    "Kawai grand",
+    "Knight upright",
+    "Yamaha upright",
+    "harpsichords",
+    "TX81Z FM piano",
+    "harps",
+    "tuned percussion"
+   ],
+   "roles": [
+    "Acoustic Pianos",
+    "Upright Piano"
+   ],
+   "method": "git",
+   "url": "https://github.com/sgossner/VCSL.git",
+   "size": "multi-GB (pianos subset about 680 MB as SFZ)",
+   "source": "https://github.com/sgossner/VCSL",
+   "checked": "repository reachable; folder list read",
+   "sparse": [
+    "LICENSE",
+    "README.md",
+    "Chordophones/Zithers/Grand Piano, Steinway B",
+    "Chordophones/Zithers/Grand Piano, Kawai",
+    "Chordophones/Zithers/Upright Piano, Yamaha",
+    "Idiophones/Struck Idiophones/Tambourine 1",
+    "Idiophones/Struck Idiophones/Shaker, Small"
+   ]
+  },
+  {
+   "id": "vsco2ce",
+   "name": "VSCO 2 Community Edition",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "violin section",
+    "viola section",
+    "cello section",
+    "solo contrabass",
+    "trumpet",
+    "horn",
+    "trombone",
+    "tuba",
+    "organ",
+    "upright piano",
+    "woodwinds"
+   ],
+   "roles": [
+    "Orchestral Strings",
+    "Brass Section",
+    "Upright Bass (solo contrabass)"
+   ],
+   "method": "git",
+   "url": "https://github.com/sgossner/VSCO-2-CE.git",
+   "size": "about 3 GB",
+   "source": "https://github.com/sgossner/VSCO-2-CE",
+   "checked": "repository reachable; folder list read",
+   "sparse": [
+    "LICENSE",
+    "Brass",
+    "Woodwinds/Flute",
+    "Woodwinds/Clarinet",
+    "Woodwinds/Oboe",
+    "Woodwinds/Bassoon",
+    "Strings/Violin Section",
+    "Strings/Viola Section",
+    "Strings/Cello Section",
+    "Strings/Solo Violin",
+    "Strings/Solo Contrabass"
+   ]
+  },
+  {
+   "id": "splendid-grand",
+   "name": "Splendid Grand Piano",
+   "tier": "safe",
+   "licence": "Public domain",
+   "covers": [
+    "Steinway grand, 4 velocity layers"
+   ],
+   "roles": [
+    "Acoustic Pianos (light, 77 MB)"
+   ],
+   "method": "git",
+   "url": "https://github.com/sfzinstruments/SplendidGrandPiano.git",
+   "size": "77 MB",
+   "source": "https://sfzinstruments.github.io/pianos",
+   "checked": "repository reachable"
+  },
+  {
+   "id": "upright-kw",
+   "name": "FreePats Upright Piano KW",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "Kawai upright"
+   ],
+   "roles": [
+    "Upright Piano"
+   ],
+   "method": "git",
+   "url": "https://github.com/freepats/upright-piano-kw.git",
+   "size": "32 to 83 MB",
+   "source": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html",
+   "checked": "repository reachable"
+  },
+  {
+   "id": "old-piano-fb",
+   "name": "FreePats Old Piano FB",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "old player piano, honky-tonk tone"
+   ],
+   "roles": [
+    "Tack / honky-tonk upright"
+   ],
+   "method": "url",
+   "url": "https://github.com/freepats/old-piano-FB/releases/download/2020-04-01/PianoFB-SFZ+FLAC-20200401.7z",
+   "size": "34 MB",
+   "source": "https://freepats.zenvoid.org/Piano/honky-tonk-piano.html",
+   "checked": ""
+  },
+  {
+   "id": "fm-piano1",
+   "name": "FreePats FM Piano 1",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "FM electric piano recorded from the Hexter soft synth"
+   ],
+   "roles": [
+    "FM Electric Piano (alternative to Bank A)"
+   ],
+   "method": "url",
+   "url": "https://github.com/freepats/fm-piano1/releases/download/2019-09-16/FM-Piano1-SFZ+FLAC-20190916.7z",
+   "size": "24 MB",
+   "source": "https://freepats.zenvoid.org/ElectricPiano/synthesized-piano.html",
+   "checked": ""
+  },
+  {
+   "id": "fm-piano2",
+   "name": "FreePats FM Piano 2",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "brighter FM electric piano"
+   ],
+   "roles": [
+    "FM Electric Piano (alternative to Bank A)"
+   ],
+   "method": "url",
+   "url": "https://github.com/freepats/fm-piano2/releases/download/2016-11-12/FM-Piano2-SFZ+FLAC-20161112.7z",
+   "size": "8.7 MB",
+   "source": "https://freepats.zenvoid.org/ElectricPiano/synthesized-piano.html",
+   "checked": ""
+  },
+  {
+   "id": "drawbar-organ",
+   "name": "FreePats Drawbar Organ Emulation",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "drawbar organ recorded from the setBfree emulator"
+   ],
+   "roles": [
+    "Tonewheel organ (alternative to Bank A)"
+   ],
+   "method": "url",
+   "url": "https://freepats.zenvoid.org/Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SFZ-20190712.tar.xz",
+   "size": "5.8 MB",
+   "source": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+   "checked": "URL taken from the page; not download-tested from the build workspace"
+  },
+  {
+   "id": "rock-organ",
+   "name": "FreePats Rock Organ Emulation",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "rock drawbar organ (setBfree)"
+   ],
+   "roles": [
+    "Rock organ (alternative to Bank A)"
+   ],
+   "method": "url",
+   "url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SFZ-20190715.tar.xz",
+   "size": "12 MB",
+   "source": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+   "checked": "URL taken from the page; not download-tested from the build workspace"
+  },
+  {
+   "id": "perc-organ",
+   "name": "FreePats Percussive Organ Emulation",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "percussive drawbar organ (setBfree)"
+   ],
+   "roles": [
+    "Percussive organ (alternative to Bank A)"
+   ],
+   "method": "url",
+   "url": "https://freepats.zenvoid.org/Organ/PercussiveOrganEmulation/PercussiveOrganEmulation-SFZ-20190715.tar.xz",
+   "size": "12 MB",
+   "source": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+   "checked": "URL taken from the page; not download-tested from the build workspace"
+  },
+  {
+   "id": "church-organ",
+   "name": "FreePats Church Organ Emulation",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "church organ recorded from the Aeolus emulator"
+   ],
+   "roles": [
+    "Pipe organ (alternative to Bank A)"
+   ],
+   "method": "url",
+   "url": "https://freepats.zenvoid.org/Organ/ChurchOrganEmulation/ChurchOrganEmulation-SFZ-20190924.tar.xz",
+   "size": "13 MB",
+   "source": "https://freepats.zenvoid.org/Organ/pipe-organ.html",
+   "checked": "URL taken from the page; not download-tested from the build workspace"
+  },
+  {
+   "id": "caveman-cosmonaut",
+   "name": "Karoryfer Caveman Cosmonaut",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "synth built from a 1983 transistor organ"
+   ],
+   "roles": [
+    "Transistor organ / synth colours"
+   ],
+   "method": "git",
+   "url": "https://github.com/sfzinstruments/karoryfer.caveman-cosmonaut.git",
+   "size": "not stated",
+   "source": "https://sfzinstruments.github.io/synthesizers",
+   "checked": "repository reachable"
+  },
+  {
+   "id": "salamander",
+   "name": "Salamander Grand Piano V3",
+   "tier": "attribution",
+   "licence": "CC-BY-3.0",
+   "credit": "Salamander Grand Piano by Alexander Holm, CC BY 3.0",
+   "covers": [
+    "Yamaha C5 grand, 16 velocity layers"
+   ],
+   "roles": [
+    "Acoustic Pianos (main concert grand)"
+   ],
+   "method": "git",
+   "url": "https://github.com/sfzinstruments/SalamanderGrandPiano.git",
+   "size": "394 MB to 1.2 GB",
+   "source": "https://github.com/sfzinstruments/SalamanderGrandPiano",
+   "checked": "repository reachable; licence read on the repository page"
+  },
+  {
+   "id": "greg-sullivan-ep",
+   "name": "Greg Sullivan E-Pianos",
+   "tier": "attribution",
+   "licence": "CC-BY-3.0",
+   "credit": "E-Pianos by Greg Sullivan (sullivang.net), CC BY 3.0; SFZ mapping by kinwie",
+   "covers": [
+    "Yamaha CP80 electric grand",
+    "Wurlitzer EP200",
+    "Hohner Pianet T"
+   ],
+   "roles": [
+    "Electric grand (CP80)",
+    "Reed electric piano (real Wurlitzer)",
+    "Pianet"
+   ],
+   "method": "git",
+   "url": "https://github.com/sfzinstruments/GregSullivan.E-Pianos.git",
+   "size": "21.5 MB",
+   "source": "https://github.com/sfzinstruments/GregSullivan.E-Pianos",
+   "checked": "cloned and licence file read"
+  },
+  {
+   "id": "headroom-piano",
+   "name": "Headroom Piano",
+   "tier": "attribution",
+   "licence": "CC-BY-4.0",
+   "credit": "Headroom Piano by Bengt Nilsson, CC BY 4.0",
+   "covers": [
+    "Yamaha C3 grand"
+   ],
+   "roles": [
+    "Acoustic Pianos (pop/rock grand)"
+   ],
+   "method": "manual",
+   "url": "https://sfzinstruments.github.io/pianos",
+   "size": "156 MB",
+   "source": "https://sfzinstruments.github.io/pianos",
+   "checked": "licence from the index page only; download link not resolved"
+  },
+  {
+   "id": "jrhodes3d",
+   "name": "jRhodes3d",
+   "tier": "personal",
+   "licence": "CC-BY-NC-4.0 (samples)",
+   "covers": [
+    "1977 Rhodes Mark I Stage 73"
+   ],
+   "roles": [
+    "Tine electric piano (real)"
+   ],
+   "method": "git",
+   "url": "https://github.com/sfzinstruments/jlearman.jRhodes3d.git",
+   "size": "92 MB",
+   "source": "https://sfzinstruments.github.io/pianos/jrhodes3d",
+   "checked": "repository reachable",
+   "warning": "Non-commercial. A re-looped General MIDI version of the same Rhodes inside the Discord SFZ GM Bank carries a header saying CC0 by the same author. The two statements conflict: ask the author (Jeff Learman) in writing before bundling either."
+  },
+  {
+   "id": "electric-bass-yr",
+   "name": "FreePats Clean Electric Bass YR",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "Yamaha RBX bass, finger and pick"
+   ],
+   "roles": [
+    "Electric Bass"
+   ],
+   "method": "git",
+   "url": "https://github.com/freepats/electric-bass-YR.git",
+   "size": "about 5 MB",
+   "source": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html",
+   "checked": "LICENSE.txt and README read 2026-12-01: CC0 1.0"
+  },
+  {
+   "id": "growlybass",
+   "name": "Karoryfer Growlybass",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "Squier Jazz Bass, 4 layers, 4 round robins"
+   ],
+   "roles": [
+    "Electric Bass"
+   ],
+   "method": "git",
+   "url": "https://github.com/sfzinstruments/karoryfer.growlybass.git",
+   "size": "159 MB",
+   "source": "https://shop.karoryfer.com",
+   "checked": "LICENSE (CC0 1.0 legal code) and readme read 2026-12-01"
+  },
+  {
+   "id": "muldjordkit",
+   "name": "MuldjordKit (FreePats stereo SFZ)",
+   "tier": "attribution",
+   "licence": "CC-BY-4.0",
+   "covers": [
+    "Tama Superstar acoustic kit"
+   ],
+   "roles": [
+    "Acoustic Drum Kit"
+   ],
+   "method": "git",
+   "url": "https://github.com/freepats/muldjordkit.git",
+   "size": "about 160 MB",
+   "source": "https://freepats.zenvoid.org/Percussion/acoustic-drum-kit.html",
+   "credit": "MuldjordKit by Lars Muldjord / DrumGizmo.org, CC BY 4.0",
+   "checked": "LICENSE.txt (CC BY 4.0) and README read 2026-12-01"
+  },
+  {
+   "id": "big-rusty-drums",
+   "name": "Karoryfer Big Rusty Drums",
+   "tier": "safe",
+   "licence": "CC0-1.0",
+   "covers": [
+    "Full acoustic kit, brushes and mallets on the snare"
+   ],
+   "roles": [
+    "Acoustic Drum Kit"
+   ],
+   "method": "git",
+   "url": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums.git",
+   "size": "about 590 MB",
+   "source": "https://shop.karoryfer.com",
+   "checked": "LICENSE (CC0 1.0 legal code) read 2026-12-01"
+  }
+ ],
+ "gaps": [
+  "No real tine electric piano (Rhodes type) with a licence that clearly allows commercial bundling was found.",
+  "No real Clavinet multisample with a clear free licence was found.",
+  "No real tonewheel organ through a rotary speaker was found; the free organ sets are recordings of software emulators.",
+  "The specific branded pianos in the list (for example particular concert grands of particular makers) exist free only as: Yamaha C5 (Salamander), Yamaha C3 (Headroom), Steinway B and Kawai (VCSL), Steinway (Splendid)."
+ ]
+}
